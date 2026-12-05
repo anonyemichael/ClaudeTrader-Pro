@@ -920,3 +920,4 @@ Date,Time (UTC),Exchange,Symbol,Side,Quantity,Price,Total USD,Fee (est.),Net Amo
 2026-12-04,10:03:42,Bybit,CRYPTO,BTCUSDT,,,50533.10000,,,,BLOCKED,BLOCKED,"Failed: Break and retest of key swing level"
 2026-12-04,20:11:30,Bybit,CRYPTO,BTCUSDT,,,48355.90000,,,,BLOCKED,BLOCKED,"Failed: Break and retest of key swing level; Candlestick confirmation at retest"
 2026-12-05,05:35:26,Bybit,CRYPTO,BTCUSDT,,,44943.80000,,,,BLOCKED,BLOCKED,"Failed: Break and retest of key swing level; Candlestick confirmation at retest"
+2026-12-05,16:44:07,Bybit,CRYPTO,BTCUSDT,,,42931.00000,,,,BLOCKED,BLOCKED,"Failed: Break and retest of key swing level; Candlestick confirmation at retest"
