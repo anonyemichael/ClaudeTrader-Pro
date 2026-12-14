@@ -936,3 +936,4 @@ Date,Time (UTC),Exchange,Symbol,Side,Quantity,Price,Total USD,Fee (est.),Net Amo
 2026-12-12,23:35:15,Bybit,CRYPTO,BTCUSDT,,,47538.10000,,,,BLOCKED,BLOCKED,"Failed: Market structure"
 2026-12-13,11:08:07,Bybit,CRYPTO,BTCUSDT,,,47755.20000,,,,BLOCKED,BLOCKED,"Failed: Break and retest of key swing level; Candlestick confirmation at retest"
 2026-12-14,03:01:30,Bybit,CRYPTO,BTCUSDT,,,47655.80000,,,,BLOCKED,BLOCKED,"Failed: Market structure"
+2026-12-14,20:17:18,Bybit,CRYPTO,BTCUSDT,,,46597.40000,,,,BLOCKED,BLOCKED,"Failed: Market structure"
