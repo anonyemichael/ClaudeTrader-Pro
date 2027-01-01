@@ -991,3 +991,4 @@ Date,Time (UTC),Exchange,Symbol,Side,Quantity,Price,Total USD,Fee (est.),Net Amo
 2026-12-31,19:21:48,Bybit,CRYPTO,BTCUSDT,,,49280.60000,,,,BLOCKED,BLOCKED,"Failed: Candlestick confirmation at retest"
 2027-01-01,01:05:23,Bybit,CRYPTO,BTCUSDT,,,49271.70000,,,,BLOCKED,BLOCKED,"Failed: Candlestick confirmation at retest"
 2027-01-01,12:02:28,Bybit,CRYPTO,BTCUSDT,,,49495.00000,,,,BLOCKED,BLOCKED,"Failed: Candlestick confirmation at retest"
+2027-01-01,21:54:55,Bybit,CRYPTO,BTCUSDT,,,47813.00000,,,,BLOCKED,BLOCKED,"Failed: Price above EMA(50) — trend confluence; Break and retest of key swing level; Candlestick confirmation at retest"
